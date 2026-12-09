@@ -4,19 +4,19 @@
   "channel": "stable",
   "platform": "win-x64",
   "version": "1.0",
-  "build": 312,
+  "build": 315,
   "published_at": "2026-12-09T09:00:00Z",
-  "minimum_upgradable_build": 312,
+  "minimum_upgradable_build": 315,
   "notes": [
     ""
   ],
   "package": {
     "type": "full_installer",
-    "filename": "RobotAlarm-Setup-1.0.312-x64.exe",
-    "size_bytes": 31502239,
-    "sha256": "b7108dc4c347e14851c7781de55c3ed18c45fa7f9fac4900b972b74273f3b2a4",
+    "filename": "RobotAlarm-Setup-1.0.315-x64.exe",
+    "size_bytes": 31608920,
+    "sha256": "ef819d05dcc950a768974a811c6b0c39f661e0dad806b95b257b3c2012512821",
     "provider": "lanzou",
-    "url": "https://wwapt.lanzouc.com/i1q2f4j348ze",
-    "password": "1m8u"
+    "url": "https://wwapt.lanzouc.com/idt6M4j3njla",
+    "file_index": "bocr"
   }
 }
