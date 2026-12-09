@@ -13,8 +13,8 @@
   "package": {
     "type": "full_installer",
     "filename": "RobotAlarm-Setup-1.0.316-x64.exe",
-    "size_bytes": 0,
-    "sha256": "",
+    "size_bytes": 31610555,
+    "sha256": "9bca2f080ec8b9764fc3d2ca73c3aa5f735f58372249678632ff4ccaa10f9816",
     "provider": "lanzou",
     "url": "https://wwapt.lanzouc.com/ifS8o4j3vhch",
     "file_index": "9p4b"
